@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ladderz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "analog-modeling",
+    "subtractive",
+    "modular",
+    "ladder-filter",
+    "step-sequencer",
+    "arpeggiator",
+    "filter-bank",
+    "patch-bay"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

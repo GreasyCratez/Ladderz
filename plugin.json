@@ -1,0 +1,18 @@
+{
+  "name": "Ladderz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Ldrz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/ladderz-arm32.so",
+  "file64": "VST/ladderz-arm64.so",
+  "description": "East Coast modular synthesizer: three oscillators driven into an overloading mixer with a feedback loop, a high-pass and a low-pass ladder that couple into band-pass or notch, snappy contours, sync, ring modulation, sample and hold, a tap-to-plug patchbay, four patch cables that also carry audio, a three-row eight-step sequencer with arpeggiator, a fourteen-band fixed filter bank, a frequency shifter, tape echo and a spring tank. Mono, two-note, unison and up to six voices.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

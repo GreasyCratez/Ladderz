@@ -1,0 +1,22 @@
+{
+  "id": "ladderz",
+  "name": "Ladderz",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Ladderz",
+  "kind": "instrument",
+  "license": "MIT",
+  "summary": "East Coast modular synth: three oscillators into an overloading mixer with feedback, coupled high-pass and low-pass ladders, sync, FM, ring mod, tap-to-plug patchbay, three-row eight-step sequencer and arpeggiator, 14-band filter bank, frequency shifter, tape echo and spring. Mono to six voices. 72 programs.",
+  "style": "polysynth",
+  "tags": [
+    "analog-modeling",
+    "subtractive",
+    "modular",
+    "ladder-filter",
+    "step-sequencer",
+    "arpeggiator",
+    "filter-bank",
+    "patch-bay"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Ladderz/v0.3.1/docs/screenshots/ladderz.png"
+}
