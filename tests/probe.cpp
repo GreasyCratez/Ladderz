@@ -375,12 +375,15 @@ int main(int argc, char** argv)
             auto plugged = [&] { int n = 0; for (int k = 0; k < 64; ++k) n += r.p->get(p_pin00 + k) > 0.5f; return n; };
             r.put(p_mclassic, 1); r.run(0.01); check(plugged() == 4 && r.p->get(p_mclassic) == 0, "Classic plugs four pins and springs back: %.0f", plugged());
             int lo = 64, hi = 0, same = 0; std::string was;
+            int col[8] = {};
             for (int n = 0; n < 60; ++n)
             {
                 r.put(p_mrepatch, 1); r.run(0.013); std::string now; for (int k = 0; k < 64; ++k) now += r.p->get(p_pin00 + k) > 0.5f ? '1' : '0';
+                for (int k = 0; k < 64; ++k) col[k % 8] += now[(size_t)k] == '1';
                 lo = std::min(lo, plugged()); hi = std::max(hi, plugged()); same += now == was; was = now;
             }
             check(lo >= 2 && hi <= 6 && same == 0, "Repatch plugs %.0f to %.0f pins, never the same twice", lo, hi);
+            check(*std::min_element(col, col + 8) > 0, "Repatch reaches every column; Pitch got %.0f pins in 60 rolls, VCO 2 %.0f", col[0], col[1]);
             std::vector<uint8_t> saved = r.p->internalSaveState(); const int had = plugged();
             r.put(p_mclear, 1); r.run(0.01); check(plugged() == 0 && r.p->get(p_mclear) == 0, "Clear pulls every pin: %.0f left", plugged());
             r.p->internalLoadState(saved.data(), saved.size()); r.run(0.5); check(plugged() == had, "a loaded project keeps its %.0f pins, and no key fires (%.0f)", had, plugged());

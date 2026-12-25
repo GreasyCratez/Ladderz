@@ -87,6 +87,7 @@ panels again (`tools/panel_paint.py`, then `tools/render_plates.py`).
 
 ## Changes
 
+- 0.3.2: REPATCH on the PATCH page can now put pins in the first (Pitch) column too; before, it never did.
 - 0.3.1: first public release. Fuller low end than the earlier test builds (the oscillators now start in step).
 
 ## Contact

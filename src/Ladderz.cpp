@@ -91,7 +91,7 @@ class Ladderz : public mpc::Plugin
             {
                 auto roll = [&](int n) { return (int)(dice_.next() % (uint32_t)n); };
                 plug(roll(8), 3);
-                for (int k = 3 + roll(3); k > 0; --k) { const int c = 1 + roll(7), r = roll(8); if (c > 1 || r == 4 || roll(4) == 0) plug(r, c); else plug(r, 2 + roll(6)); }
+                for (int k = 3 + roll(3); k > 0; --k) { const int c = roll(8), r = roll(8); if (c > 1 || r == 4 || roll(4) == 0) plug(r, c); else plug(r, 2 + roll(6)); }
                 for (int k = 0; k < 4; ++k) change(p_att1 + k, (float)((roll(4) == 0 ? -1 : 1) * (20 + roll(36))));
             }
             for (int k = 0; k < 64; ++k) change(p_pin00 + k, (in >> k) & 1 ? 1.0f : 0.0f);
@@ -106,7 +106,7 @@ class Ladderz : public mpc::Plugin
         info.vendor = "GreasyCratez";
         info.isInstrument = true;
         info.uniqueId = MPC_FOURCC('L', 'd', 'r', 'z');
-        info.version = 3100; // 0.3.1
+        info.version = 3020; // 0.3.2
         info.numInputs = 0;
         info.numOutputs = 2;
         info.tailSamples = 441000;

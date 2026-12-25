@@ -6,7 +6,7 @@ column each parameter is on, and src/ld_params.h for the engine. tools/make_skin
 import json
 import pathlib
 
-VERSION = "0.3.1"
+VERSION = "0.3.2"
 UID = "Ldrz"
 DESCRIPTION = (
     "East Coast modular synthesizer: three oscillators driven into an overloading mixer with a feedback loop, a high-pass and a "
